@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- icon.svg for browser tabs: level, with every gap exactly one pixel wide at 16px. -->
+  <path fill="#14382a" d="M0 0h64v64H0z"/><clipPath id="b"><path d="M-3 30C9 6.0 51 6.0 63 30C51 54.0 9 54.0 -3 30z"/></clipPath><g clip-path="url(#b)"><path fill="#fbfaf3" d="M0 12h12v16H0zM0 32h12v16H0zM16 12h12v16H16zM16 32h12v16H16zM32 32h12v16H32zM48 12h12v16H48zM48 32h12v16H48z"/><path fill="#ffd23f" d="M32 12h12v16H32z"/></g></svg>

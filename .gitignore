@@ -1,0 +1,5 @@
+node_modules/
+data/pool-data*.json
+practice/season-20*.json
+.env
+*.log

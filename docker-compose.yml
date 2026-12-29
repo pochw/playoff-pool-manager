@@ -1,0 +1,50 @@
+# Self-host stack: app + Postgres + Cloudflare Tunnel.
+# See docs/deploy.md for setup. Configure secrets in a .env file (see .env.example).
+
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      # Set SLEEPER_AUTO=0 in .env to stop the automatic score and team updates.
+      SLEEPER_AUTO: ${SLEEPER_AUTO:-1}
+      VIEWER_TOKEN: ${VIEWER_TOKEN:-}
+      SERVER_SECRET: ${SERVER_SECRET}
+      COOKIE_SECURE: ${COOKIE_SECURE:-1}
+      PORT: 8080
+    depends_on:
+      db:
+        condition: service_healthy
+    # Only this computer can reach the port. Everyone else comes through the tunnel,
+    # which sends the real visitor address that the wrong-password limit counts by.
+    ports:
+      - "127.0.0.1:8080:8080"
+
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - pooldb:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      TUNNEL_TOKEN: ${CF_TUNNEL_TOKEN}
+    depends_on:
+      - app
+
+volumes:
+  pooldb:

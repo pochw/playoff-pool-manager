@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "config": {
+    "poolName": "NFL Playoff Pool",
+    "season": "2026",
+    "weeks": [
+      { "id": "WC", "name": "Wild Card" },
+      { "id": "DIV", "name": "Divisional" },
+      { "id": "CONF", "name": "Conference Championships" },
+      { "id": "SB", "name": "Super Bowl" }
+    ],
+    "rosterSlots": [
+      { "id": "QB", "label": "QB", "positions": ["QB"] },
+      { "id": "RB1", "label": "RB", "positions": ["RB"] },
+      { "id": "RB2", "label": "RB", "positions": ["RB"] },
+      { "id": "WR1", "label": "WR", "positions": ["WR"] },
+      { "id": "WR2", "label": "WR", "positions": ["WR"] },
+      { "id": "TE", "label": "TE", "positions": ["TE"] },
+      { "id": "FLEX", "label": "Flex", "positions": ["RB", "WR", "TE"] }
+    ],
+    "playerReuseAllowed": false
+  },
+  "entries": [
+    { "id": "101", "name": "Sample Player 1", "createdAt": "2026-07-04T00:00:00.000Z" },
+    { "id": "102", "name": "Sample Player 2", "createdAt": "2026-07-04T00:00:00.000Z" }
+  ],
+  "players": [
+    { "id": "nathaniel-peck", "name": "Nathaniel Peck", "position": "QB", "team": "KC" },
+    { "id": "raymond-baird", "name": "Raymond Baird", "position": "RB", "team": "CAR" },
+    { "id": "terrence-alden", "name": "Terrence Alden", "position": "RB", "team": "DET" },
+    { "id": "darius-morales", "name": "Darius Morales", "position": "WR", "team": "BUF" },
+    { "id": "emilio-cardenas", "name": "Emilio Cardenas", "position": "WR", "team": "SEA" },
+    { "id": "hollis-kestner", "name": "Hollis Kestner", "position": "TE", "team": "SF" },
+    { "id": "kendall-parr", "name": "Kendall Parr", "position": "WR", "team": "DAL" }
+  ],
+  "lineups": [
+    {
+      "entryId": "101",
+      "week": "WC",
+      "slots": {
+        "QB": "nathaniel-peck",
+        "RB1": "raymond-baird",
+        "RB2": "terrence-alden",
+        "WR1": "darius-morales",
+        "WR2": "emilio-cardenas",
+        "TE": "hollis-kestner",
+        "FLEX": "kendall-parr"
+      },
+      "submittedAt": "2026-07-04T00:00:00.000Z",
+      "locked": false
+    }
+  ],
+  "scores": {
+    "WC": {
+      "nathaniel-peck": 23.4,
+      "raymond-baird": 17.6,
+      "terrence-alden": 12.8,
+      "darius-morales": 25.2,
+      "emilio-cardenas": 16.4,
+      "hollis-kestner": 10.5,
+      "kendall-parr": 19.1
+    }
+  }
+}

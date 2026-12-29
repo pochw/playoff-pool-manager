@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- Source of server/public/share.png, the picture shown when the pool's link is shared.
+     To redraw it, open this file in a browser at 1200 by 630 and save a screenshot. -->
+<meta charset="utf-8">
+<style>
+@font-face { font-family: Anybody; src: url(../src/ui/fonts/anybody-v13.woff2); font-weight: 400 800; font-stretch: 50% 150%; }
+@font-face { font-family: Archivo; src: url(../src/ui/fonts/archivo-v25.woff2); font-weight: 400 700; font-stretch: 62% 125%; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1200px; height: 630px; overflow: hidden; position: relative; background: #1f5a41; color: #fbfaf3; font-family: Anybody; }
+h1 { position: absolute; left: 64px; top: 50%; transform: translateY(-50%); width: 500px; font-size: 84px; line-height: 1; font-weight: 800; font-stretch: 80%; }
+.card { position: absolute; left: 560px; top: 44px; display: grid; grid-template-columns: 172px 262px 172px; grid-template-rows: 78px repeat(5, 118px); gap: 8px; }
+.hd { align-self: center; text-align: center; font-size: 30px; font-weight: 700; font-stretch: 80%; color: #b9d1c4; }
+.hd.on { color: #fbfaf3; }
+.box { background: #113525; border-radius: 4px; box-shadow: inset 0 2px rgb(255 255 255 / .09), 0 2px 3px rgb(4 20 13 / .5); display: grid; align-content: center; justify-items: center; font-weight: 700; font-size: 31px; line-height: 1.15; white-space: nowrap; }
+.box b { font-weight: 700; font-size: 37px; font-stretch: 78%; }
+.wide { font-size: 40px; } .wide b { font-size: 46px; }
+.live b, .pick { color: #ffd23f; }
+.hole { background: #0a2117; box-shadow: inset 0 7px 9px rgb(0 0 0 / .55); }
+.frame { grid-row: 1 / -1; grid-column: 2; margin: -8px; border: 5px solid #fbfaf3; border-radius: 9px; }
+</style>
+<h1>Seven picks<br>a round.<br>No player<br>twice.</h1>
+<div class="card">
+  <span class="hd" style="grid-area:1/1">WC</span><span class="hd on" style="grid-area:1/2;font-size:36px">Divisional</span><span class="hd" style="grid-area:1/3">CONF</span>
+  <div class="box" style="grid-area:2/1">Halstead<b>24.0</b></div><div class="box wide" style="grid-area:2/2">Keane<b>22.0</b></div><div class="box hole" style="grid-area:2/3"></div>
+  <div class="box" style="grid-area:3/1">Baird<b>10.8</b></div><div class="box wide live" style="grid-area:3/2">Alden<b>26.6</b></div><div class="box hole" style="grid-area:3/3"></div>
+  <div class="box" style="grid-area:4/1">Voss<b>25.3</b></div><div class="box wide live" style="grid-area:4/2">Morales<b>13.1</b></div><div class="box" style="grid-area:4/3">Alston</div>
+  <div class="box" style="grid-area:5/1">Byrne<b>18.0</b></div><div class="box wide hole pick" style="grid-area:5/2">Pick</div><div class="box hole" style="grid-area:5/3"></div>
+  <div class="box" style="grid-area:6/1"></div><div class="box wide" style="grid-area:6/2"></div><div class="box hole" style="grid-area:6/3"></div>
+  <i class="frame"></i>
+</div>

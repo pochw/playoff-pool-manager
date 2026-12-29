@@ -1,0 +1,20 @@
+{
+  "name": "playoff-pool-manager",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Runs an NFL playoff fantasy pool, from picks to live scores",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test",
+    "practice": "node practice/server.js",
+    "next": "node practice/next.js"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "optionalDependencies": {
+    "pg": "^8.13.1"
+  }
+}

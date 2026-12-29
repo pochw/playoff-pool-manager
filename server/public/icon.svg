@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- The card cut into a football: four rounds across, one box still in play. -->
+  <path fill="#14382a" d="M0 0h64v64H0z"/>
+  <clipPath id="ball"><path d="M3 32C13 9 51 9 61 32C51 55 13 55 3 32z"/></clipPath>
+  <g transform="rotate(-20 32 32)"><g clip-path="url(#ball)">
+    <path fill="#fbfaf3" d="M3 14h11.88v16.25h-11.88zM18.38 14h11.88v16.25h-11.88zM49.13 14h11.88v16.25h-11.88zM3 33.75h11.88v16.25h-11.88zM18.38 33.75h11.88v16.25h-11.88zM33.75 33.75h11.88v16.25h-11.88zM49.13 33.75h11.88v16.25h-11.88z"/>
+    <path fill="#ffd23f" d="M33.75 14h11.88v16.25h-11.88z"/>
+  </g></g>
+</svg>
